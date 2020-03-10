@@ -1,3 +1,5 @@
+### [[Blog]]
+
 # specyfikacja
 Wynajem sal konferencyjnych i warsztatowych
 
