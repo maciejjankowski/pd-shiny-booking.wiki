@@ -11,14 +11,14 @@ Rendered mocked page with Login:
 Rendered mocked page with Register:
 ![](Register.png)
 Rendered mocked page with Admin Page Halls:
-![](Admin Page Halls.png) 
+![](Admin Page Halls.png)
 Rendered mocked page with Admin Page Offers Pending Approval:
-![](Admin Page Offers Pending Approval.png) 
+![](Admin Page Offers Pending Approval.png)
 Rendered mocked page with Admin Page Users:
-![](Admin Page Users.png) 
+![](Admin Page Users.png)
 Rendered mocked page with User Page Hstory:
-![](User Page History.png) 
+![](User Page History.png)
 Rendered mocked page with User Page Notifications:
-![](User Page Noifications.png) 
+![](User Page Noifications.png)
 Rendered mocked page with User Page Settings:
-![](User Page Settings.png) 
+![](User Page Settings.png)
